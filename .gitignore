@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store  # macOS system file
+clientportal/
+clientportal_andrea/
+schwab_token.json
+schwab_config.json
+__pycache__
+output/
+docs/
+accounts.csv

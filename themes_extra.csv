@@ -1,0 +1,53 @@
+ticker,exchange,theme,themeGroup
+# Themes for tickers that are not on the Asymmetric sheet of Themes.xlsx.
+# exchange uses the same codes as Themes.xlsx (NYSE, NASDAQ, HK, SGX, WSE, ...); blank = any exchange.
+# All US exchanges (NYSE, NASDAQ, ARCA, OTC...) count as one market. The Asymmetric sheet in Themes.xlsx wins
+# over rows here. Accounts with a theme in accounts.csv (IRA Glenn = Dividend) skip this file.
+# Special tickers: OPT = all options, CASH = cash balances.
+FRO,NYSE,Shipping,other
+INSW,NYSE,Shipping,other
+STNG,NYSE,Shipping,other
+TEN,NYSE,Shipping,other
+TNK,NYSE,Shipping,other
+DHT,NYSE,Shipping,other
+ASC,NYSE,Shipping,other
+SBLK,NYSE,Shipping,other
+SCHD,NYSE,Diversification,other
+VYM,NYSE,Diversification,other
+MRK,NYSE,Diversification,other
+PEP,NYSE,Diversification,other
+PG,NYSE,Diversification,other
+AMGN,NYSE,Diversification,other
+ENB,NYSE,Diversification,other
+VB,NYSE,Diversification,other
+XLK,NYSE,Diversification,other
+XOM,NYSE,Oil & Gas Producers,other
+XOP,NYSE,Oil & Gas Producers,other
+CRK,NYSE,Offshore Oil,insider
+GPRK,NYSE,Offshore Oil,insider
+5E2,SGX,Offshore Oil,insider
+CKA,ASX,Coal,insider
+URNM,NYSE,Uranium,insider
+GREK,NYSE,Greece,insider
+KWEB,NYSE,China,insider
+BBAR,NYSE,Argentina,insider
+IRS,NYSE,Argentina,insider
+LKOD,VALUE,Sanctioned,insider
+ATAD,LSEIOB1,Sanctioned,insider
+AGRO.USD,VALUE,Sanctioned,insider
+GLTR.OLD,VALUE,Sanctioned,insider
+RSXJ,VALUE,Sanctioned,insider 
+MNOD,VALUE,Sanctioned,insider 
+PHOR.MR1,CORPACT,Sanctioned,insider
+PHOR.MR2,CORPACT,Sanctioned,insider
+EVR,LSE,Sanctioned,insider
+SVST,VALUE,Sanctioned,insider
+MHPC,LSEIOB1,Agriculture,insider
+IRL,WSE,Agriculture,insider
+ICL,NYSE,Agriculture,insider
+FNDA,ARCA,Diversification
+FNDF,ARCA,Diversification
+OPT,,Bear Put Spread,insider
+CASH,,Cash,cash
+DUK,NYSE,Diversification,other
+MSFT,NASDAQ,Diversification,other

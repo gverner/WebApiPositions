@@ -1,0 +1,15 @@
+{
+  "theme": "dark",
+  "model": "sonnet",
+  "permissions": {
+    "allow": ["Read(src/**)", "Bash(npm test)"],
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(**/*secret*)",
+      "Read(**/credentials/**)",
+      "Read(**/schwab_config.json)",
+      "Read(**/schwab_token.json)"
+    ]
+  }
+}
