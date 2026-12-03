@@ -4,15 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-`ib_positions.py` is a single, standard-library-only Python script. It pulls positions for all IBKR accounts through the Client Portal Gateway (`clientportal/`), assigns each holding a theme, and writes a self-contained interactive HTML report plus CSV/JSON to `output/`. There is no build, lint or test suite, and the folder is not a git repo.
+`ib_positions.py` is a single, standard-library-only Python script. It pulls positions for all IBKR accounts through the Client Portal Gateway (`clientLogin1/`), assigns each holding a theme, and writes a self-contained interactive HTML report plus CSV/JSON to `output/`. There is no build, lint or test suite, and the folder is not a git repo.
 
 ## Running
 
 ```bash
-# 1. Start both gateways (each stays running). Glenn's login: clientportal/ on 5001.
-#    Andrea's login (her Roth U19463890 and IRA U19478447): clientportal_andrea/ on 5002.
-cd clientportal && bin/run.sh root/conf.yaml
-cd clientportal_andrea && bin/run.sh root/conf.yaml
+# 1. Start both gateways (each stays running). Glenn's login: clientLogin1/ on 5001.
+#    Andrea's login (her Roth U19463890 and IRA U19478447): clientLogin2/ on 5002.
+cd clientLogin1 && bin/run.sh root/conf.yaml
+cd clientLogin2 && bin/run.sh root/conf.yaml
 # 2. The users must log in in a browser (2FA) - Claude cannot do this step:
 #    Glenn at https://localhost:5001, Andrea at https://127.0.0.1:5002
 #    (different host names keep the two logins' cookies apart)

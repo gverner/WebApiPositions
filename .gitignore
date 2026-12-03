@@ -1,7 +1,7 @@
 node_modules/
 .DS_Store  # macOS system file
-clientportal/
-clientportal_andrea/
+clientLogin1/
+clientLogin2/
 schwab_token.json
 schwab_config.json
 __pycache__

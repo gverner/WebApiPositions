@@ -22,8 +22,8 @@ Usage:
   python3 ib_positions.py --yes                # if a gateway fails, carry on with the other(s)
   python3 ib_positions.py --gateway Glenn=https://127.0.0.1:5001/v1/api   # just one gateway
 
-Two gateways are pulled and merged (see GATEWAYS): Glenn's login on port 5001 (clientportal/)
-and Andrea's on port 5002 (clientportal_andrea/). If one fails you are asked whether to go on
+Two gateways are pulled and merged (see GATEWAYS): Glenn's login on port 5001 (clientLogin1/)
+and Andrea's on port 5002 (clientLogin2/). If one fails you are asked whether to go on
 with the other.
 
 Schwab (Trader API) is pulled too when schwab_config.json exists (app_key, app_secret,
@@ -58,7 +58,7 @@ from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # One Client Portal Gateway per IBKR login. Andrea's IRA and Roth need her own login, so her
-# gateway is a second copy (clientportal_andrea/) on port 5002. 5001 avoids macOS AirPlay on 5000.
+# gateway is a second copy (clientLogin2/) on port 5002. 5001 avoids macOS AirPlay on 5000.
 # Each login is done in a browser at the "login" URL. The two use different host names so their
 # browser cookies don't collide (cookies ignore the port).
 GATEWAYS = [
