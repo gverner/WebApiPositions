@@ -843,8 +843,8 @@ const VIEWS=[
  {id:"broker",label:"By Broker",levels:["broker","account","theme"]},
  {id:"account",label:"By Account",levels:["account","theme"],optional:"currency"},
  {id:"flat",label:"All Positions",levels:[]}];
-const COLS=[["invested","Invested USD"],["pInv","% of Grp"],["gain","Gain/Loss"],["pGain","% Gain/Loss"],
- ["marketValue","Market Value"],["pMV","% of MV"],["cash","Cash"]];
+const COLS=[["marketValue","Market Value"],["pMV","% of MV"],["gain","Gain/Loss"],["pGain","% Gain/Loss"],
+ ["invested","Invested USD"],["pInv","% of Grp"],["cash","Cash"]];
 let view=VIEWS[0],open=new Set(),sortKey="marketValue",sortDir=-1;
 // levels for the current view; a view's optional level (currency) is added only when its box is ticked
 const lv=()=>view.optional&&$("fCcy").checked?[...view.levels,view.optional]:view.levels;

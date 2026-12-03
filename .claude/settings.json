@@ -1,6 +1,4 @@
 {
-  "theme": "dark",
-  "model": "sonnet",
   "permissions": {
     "allow": ["Read(src/**)", "Bash(npm test)"],
     "deny": [
